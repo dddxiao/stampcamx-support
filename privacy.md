@@ -8,7 +8,7 @@ StampCamX ("the app") is a camera that prints the date on photos.
 **None.** StampCamX does not collect, transmit or share any personal information, photos or usage data. It has no accounts, no servers, no ads, no analytics and no tracking, and it does not connect to the internet.
 
 ## Your photos and videos
-Photos and videos you take are saved to your photo library on your device. To gather them in a **StampedX** album, the app asks for access to your photo library; choosing **Limited Access** is enough, and the app only uses that access to create the StampedX album and add what it saves. If you decline, the app saves with **add-only** access and no album. When you stamp existing photos, you choose them with Apple's photo picker, which gives the app only the photos you pick. Photo details such as the date and location stay in the files on your device.
+Photos and videos you take are saved to your photo library on your device. To gather them in a **StampCamX** album, the app asks for access to your photo library; choosing **Limited Access** is enough, and the app only uses that access to create the StampCamX album and add what it saves. If you decline, the app saves with **add-only** access and no album. When you stamp existing photos, you choose them with Apple's photo picker, which gives the app only the photos you pick. Photo details such as the date and location stay in the files on your device.
 
 ## Microphone
 When you record a video, the app uses the microphone to record its sound. Sound is saved only in the video on your device.
