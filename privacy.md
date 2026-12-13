@@ -1,0 +1,23 @@
+# StampCamX Privacy Policy
+
+_Effective date: December 13, 2026_
+
+StampCamX ("the app") is a camera that prints the date on photos.
+
+## Information we collect
+**None.** StampCamX does not collect, transmit or share any personal information, photos or usage data. It has no accounts, no servers, no ads, no analytics and no tracking, and it does not connect to the internet.
+
+## Your photos
+Photos you take are saved to your photo library on your device. The app asks only for permission to **add** photos; it cannot read your library. When you stamp existing photos, you choose them with Apple's photo picker, which gives the app only the photos you pick, and only while you use that screen. Photo details such as the date and location stay in the photo files on your device.
+
+## Information stored on your device
+Your stamp settings (position, lettering, colour, format, size) are stored only on your device and are removed when you delete the app.
+
+## Children's privacy
+StampCamX collects no information from anyone, so it collects no information from children under 13.
+
+## Changes to this policy
+If this policy changes, the updated version will be posted on this page with a new effective date.
+
+## Contact
+xiaochai168@gmail.com
