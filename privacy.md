@@ -1,6 +1,6 @@
 # StampCamX Privacy Policy
 
-_Effective date: version 1.1_
+_Effective date: December 14, 2026 (StampCamX 1.1)_
 
 StampCamX ("the app") is a camera that prints the date on photos.
 
